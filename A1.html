@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+</head>
+<body>
+    <p id="despacito"></p>
+    <p id="despacit0"></p>
+     <p id="demo"></p>
+     <p id="demo1"></p>
+     <p id="demo2"></p>
+    <script>
+      var numbers = [32,391,23,6,43]
+      var numbers1 = [32,391,23,6,43]
+      var string = ["Bear","Alligator","Duck","Cat",]
+      function multiply(num){
+      return num * 5
+      }
+      function htl(){
+        numbers1.sort(function(a,b){return a-b} ) 
+        return numbers1
+      }
+      
+      function lth() {
+          numbers1.sort(function (a, b) { return b-a })
+          return numbers1
+        }
+
+        // function shtl() {
+        //     string.sort(function (a, b) { return a-b })
+        //     return string
+        //   }
+      
+      var newarray = numbers.map(multiply)
+      document.getElementById("despacito").innerHTML = numbers
+       document.getElementById("despacit0").innerHTML = newarray
+       document.getElementById("demo").innerHTML = htl()
+      
+       document.getElementById("demo1").innerHTML = lth()
+      //  document.getElementById("demo2").innerHTML = shtl()
+    </script>
+</body>
+</html>
